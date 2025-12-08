@@ -4,18 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bienvenido - Cuidado de Mascotas</title>
+    
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
     <link rel="stylesheet" href="diseno.css" />
   </head>
   <body>
     
-    <header class="botones">
+    <header class="botones" >
       <nav class="menu">
         <ul class="ul">
-          <li><a href="#">Inicio</a></li>
-          <li><a href="#">Nosotros</a></li>
+          <li ><a href="#" class="opciones">Inicio </a></li>
+          <li><a href="#" class="opciones">Nosotros</a></li>
           <li>
-            <div class="dropdown">
-              <button>Servicios ⬇️</button>
+            <div class="dropdown" >
+              <button >Servicios ⬇️</button>
               <div class="dropdown-content">
                 <a href="#">Servicios de Veterinaria</a>
                 <a href="#">Servicios de Peluquería</a>
@@ -31,14 +36,15 @@
               </div>
             </div>
           </li>
-          <li><a href="#">Nuestras Instalaciones</a></li>
-         
+          <li><a href="#" class="opciones">Nuestras Instalaciones</a></li>
+        
           <img src="imag/logoHuella.png" alt="Logo" class="logo" />
         </ul>
+        
       </nav>
+      
     </header>
 
-    <!-- MAIN -->
     <main class="imagenesPrincipales">
       <section>
         <img src="imag/goldenRetiver.png" alt="Golden Retriever" class="imagenGolden" />
@@ -52,25 +58,83 @@
         </h1>
       </div>
     </main>
+ <div class="container my-5">
 
-    <!-- FOOTER -->
-  <footer>
-  <div class="footer-content">
-    <!-- Botón Bienvenidos dentro del footer -->
-    <div class="dropdown">
-      <button>Bienvenidos 👋</button>
-      <div class="dropdown-content">
-        <a href="#">Administrador</a>
-        <a href="#">Cliente</a>+
-      </div>
+  
+      <section class="mb-5">
+        <h3>1. Distribución Básica con col</h3>
+        <div class="row g-3">
+          <div class="col">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">Col 1</div>
+          </div>
+          <div class="col">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">Col 2</div>
+          </div>
+          <div class="col">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">Col 3</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <h3>2. Columnas Responsivas (col-sm, col-md, col-lg)</h3>
+        <div class="row g-3">
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">1</div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">2</div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">3</div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">4</div>
+          </div>
+        </div>
+      </section>
+
+  
+      <section class="mb-5">
+        <h3>3. Alineación de Columnas</h3>
+        <div class="row justify-content-center align-items-center g-3" style="height: 200px;">
+          <div class="col-3">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">A</div>
+          </div>
+          <div class="col-3">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">B</div>
+          </div>
+          <div class="col-3">
+            <div class="box bg-primary text-white p-3 rounded text-center fw-bold">C</div>
+          </div>
+        </div>
+      </section>
+
     </div>
 
-    <!-- Icono de contacto por WhatsApp -->
+  <footer>
+  <div class="footer-content">
+  
+   <div class="dropup">
+  <button class="btn btn-light dropdown-toggle" data-bs-toggle="dropdown">
+    Bienvenidos 👋
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Administrador</a></li>
+    <li><a class="dropdown-item" href="#">Cliente</a></li>
+  </ul>
+</div>
+
     <a href="https://wa.me/573006750681" target="_blank">
       <img src="imag/imagenTelefono.png" alt="Contacto" class="imgtelefono" />
     </a>
   </div>
 </footer>
 
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+  crossorigin="anonymous"
+></script>
   </body>
 </html>
